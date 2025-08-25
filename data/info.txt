@@ -1,0 +1,12 @@
+Balatro is a roguelike deck-building poker game where you build powerful poker hands using playing cards 
+enhanced by Jokers with unique effects.
+- You play cards to get a score to beat the ante. Minimum score will increase per round!
+- The score is based on how many chips you get and multiplied by the multiplier 
+- You can increasse these base amounts by buying Jokers, Planets, or Vouchers in the shop
+- Planets help you increase the base stats of the hand type
+- Vouchers help improve your run by giving power ups such as cheaper rerolls
+- Jokers will add to either the chip or multiplier, and each have specific conditions to activate
+- You earn money at the end of each successful round
+- The game ends when you cannot beat the score
+
+Options: [Any letter to return to previous page]

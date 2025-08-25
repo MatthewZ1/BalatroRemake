@@ -1,0 +1,25 @@
+---
+# Members of your group.
+group:  
+  - name: Matthew Zhang
+    netid: mz627
+  - name: Kenny Wang 
+    netid: khw46
+  - name: Kelly Yu
+    netid: ky322
+  - name: Amy Chan
+    netid: hc699
+
+pm:
+  name: Grace Sawatyanon
+  netid: gs622
+publish: true
+title: "BalatrOcaml"
+git-repo: "https://github.coecis.cornell.edu/mz627/cs3110-Final-Project"
+demo-video-url: "https://youtu.be/L9HmPiGw1bY"
+desc: >
+  Our project is a text based implementation of the popular game Balatro,
+  where you play poker combinations to beat the blinds and boss. After each blind, 
+  shop to upgrade your run via powerful jokers with varying abilities with 
+  cash that you earn from the blinds. There are also vouchers and planets
+  to purchase in the shop, additionally augmenting gameplay.

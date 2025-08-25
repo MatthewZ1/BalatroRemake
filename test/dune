@@ -1,0 +1,7 @@
+(test
+ (name test_final_project)
+ (deps (glob_files_rec ../data/*))
+ (libraries ounit2 final_project str)
+ (instrumentation
+  (backend bisect_ppx))
+)

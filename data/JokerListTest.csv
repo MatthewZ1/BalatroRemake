@@ -1,0 +1,40 @@
+Multiplicative_Mult,Triboulet,1,2
+Multiplicative_Mult,Straight,8,2
+Multiplicative_Mult,Flush,8,2
+Multiplicative_Mult,ThreeOfAKind,8,2
+Multiplicative_Mult,TwoPair,8,2
+MoneyChange,RoughGem,7,1
+Multiplicative_Mult,Ancient,8,2
+Chips,Bull,6,2
+Multiplicative_Mult,Baron,8,2
+Multiplicative_Mult,FlowerPot,6,3
+Additive_Mult,OnyxAgate,7,7
+Chips,Arrowhead,7,50
+Multiplicative_Mult,BlackBoard,6,3
+Additive_Mult,Fibonacci,8,8
+Additive_Mult,None,4,1
+IncHandSize,None,4,4
+Additive_Mult,QueenCheck,5,13
+Additive_Mult,Even,4,2
+Chips,Odd,4,31
+Chips,Face,4,30
+Additive_Mult,Money,7,2
+Additive_Mult,Suite_check Diamonds,5,3
+Additive_Mult,Suite_check Hearts,5,3
+Additive_Mult,Suite_check Spades,5,3
+Additive_Mult,Suite_check Clubs,5,3
+Additive_Mult,Pair,3,8
+Additive_Mult,ThreeOfAKind,4,12
+Additive_Mult,TwoPair,4,10
+Additive_Mult,Straight,4,12
+Additive_Mult,Flush,4,10
+Chips,TwoPair,4,50
+Chips,ThreeOfAKind,4,100
+Chips,TwoPair,4,80
+Chips,Straight,4,100
+Chips,Flush,4,80
+Additive_Mult,Card_check Ace,4,4
+Additive_Mult,Card_check Queen,5,6
+Multiplicative_Mult,FullHouse,6,3
+Multiplicative_Mult,StraightFlush,6,3
+Multiplicative_Mult,FourOfAKind,6,3
